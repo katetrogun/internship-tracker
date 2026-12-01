@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:45:40.999384+00:00",
+  "generated_at": "2026-12-01T11:19:45.264811+00:00",
   "errors": [
     "Amplitude (amplitude): HTTP Error 404: Not Found",
     "Marqeta (marqeta): HTTP Error 404: Not Found",
@@ -10,6 +10,33 @@
     "Clari (clari): HTTP Error 404: Not Found"
   ],
   "postings": [
+    {
+      "id": "greenhouse:robinhood:8417835",
+      "title": "Corporate Treasury Operations Intern (Summer 2027)",
+      "location": "New York, NY; Washington, DC",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835",
+      "updated_at": "2026-12-01T03:00:35-05:00",
+      "company": "Robinhood",
+      "first_seen": "2026-12-01T11:19:45.264811+00:00"
+    },
+    {
+      "id": "greenhouse:robinhood:8421861",
+      "title": "Enterprise Risk Management Intern (Summer 2027)",
+      "location": "Washington, DC",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861",
+      "updated_at": "2026-12-01T03:00:35-05:00",
+      "company": "Robinhood",
+      "first_seen": "2026-12-01T11:19:45.264811+00:00"
+    },
+    {
+      "id": "greenhouse:robinhood:8421830",
+      "title": "Finance and Strategy Intern",
+      "location": "Menlo Park, CA; New York, NY",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830",
+      "updated_at": "2026-12-01T03:00:35-05:00",
+      "company": "Robinhood",
+      "first_seen": "2026-12-01T11:19:45.264811+00:00"
+    },
     {
       "id": "greenhouse:mongodb:8346144",
       "title": "2027 - Finance Intern, San Francisco",
