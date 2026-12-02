@@ -1,6 +1,7 @@
 {
-  "generated_at": "2026-12-01T11:19:45.264811+00:00",
+  "generated_at": "2026-12-02T09:12:18.482953+00:00",
   "errors": [
+    "Udemy (udemy): HTTP Error 404: Not Found",
     "Amplitude (amplitude): HTTP Error 404: Not Found",
     "Marqeta (marqeta): HTTP Error 404: Not Found",
     "Iterable (iterable): HTTP Error 404: Not Found",
@@ -10,6 +11,15 @@
     "Clari (clari): HTTP Error 404: Not Found"
   ],
   "postings": [
+    {
+      "id": "greenhouse:robinhood:8412429",
+      "title": "Internal Communications Intern (Summer 2027)",
+      "location": "New York, NY",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429",
+      "updated_at": "2026-12-01T12:30:00-05:00",
+      "company": "Robinhood",
+      "first_seen": "2026-12-02T09:12:18.482953+00:00"
+    },
     {
       "id": "greenhouse:robinhood:8417835",
       "title": "Corporate Treasury Operations Intern (Summer 2027)",
@@ -24,16 +34,16 @@
       "title": "Enterprise Risk Management Intern (Summer 2027)",
       "location": "Washington, DC",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861",
-      "updated_at": "2026-12-01T03:00:35-05:00",
+      "updated_at": "2026-12-01T13:04:51-05:00",
       "company": "Robinhood",
       "first_seen": "2026-12-01T11:19:45.264811+00:00"
     },
     {
       "id": "greenhouse:robinhood:8421830",
-      "title": "Finance and Strategy Intern",
+      "title": "Finance and Strategy Intern (Summer 2027)",
       "location": "Menlo Park, CA; New York, NY",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830",
-      "updated_at": "2026-12-01T03:00:35-05:00",
+      "updated_at": "2026-12-01T12:01:20-05:00",
       "company": "Robinhood",
       "first_seen": "2026-12-01T11:19:45.264811+00:00"
     },
