@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:12:59.294326+00:00",
+  "generated_at": "2026-12-04T23:23:14.763764+00:00",
   "errors": [
     "Udemy (udemy): HTTP Error 404: Not Found",
     "Amplitude (amplitude): HTTP Error 404: Not Found",
@@ -7,7 +7,6 @@
     "Iterable (iterable): HTTP Error 404: Not Found",
     "HubSpot (hubspot): HTTP Error 404: Not Found",
     "Netflix (netflix): HTTP Error 404: Not Found",
-    "Gopuff (gopuff): The read operation timed out",
     "Plaid (plaid): HTTP Error 404: Not Found",
     "Clari (clari): HTTP Error 404: Not Found"
   ],
@@ -128,15 +127,6 @@
       "updated_at": "2026-11-19T17:47:05-05:00",
       "company": "Coinbase",
       "first_seen": "2026-09-08T22:50:17.760840+00:00"
-    },
-    {
-      "id": "greenhouse:databricks:6883068002",
-      "title": "Product Management Intern (Summer 2027)",
-      "location": "Bellevue, Washington; Mountain View, California; San Francisco, California",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6883068002",
-      "updated_at": "2026-12-04T04:21:30-05:00",
-      "company": "Databricks",
-      "first_seen": "2026-07-28T14:52:32.388757+00:00"
     }
   ]
 }
