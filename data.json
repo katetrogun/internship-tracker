@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:57:07.027236+00:00",
+  "generated_at": "2026-12-08T21:04:55.631779+00:00",
   "errors": [
     "Udemy (udemy): HTTP Error 404: Not Found",
     "Amplitude (amplitude): HTTP Error 404: Not Found",
@@ -11,6 +11,15 @@
     "Clari (clari): HTTP Error 404: Not Found"
   ],
   "postings": [
+    {
+      "id": "greenhouse:mongodb:8462946",
+      "title": "2027 - Finance Intern, San Francisco",
+      "location": "San Francisco",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8462946",
+      "updated_at": "2026-12-08T14:28:38-05:00",
+      "company": "MongoDB",
+      "first_seen": "2026-12-08T21:04:55.631779+00:00"
+    },
     {
       "id": "greenhouse:robinhood:8412429",
       "title": "Internal Communications Intern (Summer 2027)",
@@ -46,15 +55,6 @@
       "updated_at": "2026-12-01T12:01:20-05:00",
       "company": "Robinhood",
       "first_seen": "2026-12-01T11:19:45.264811+00:00"
-    },
-    {
-      "id": "greenhouse:mongodb:8346144",
-      "title": "2027 - Finance Intern, San Francisco",
-      "location": "San Francisco",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8346144",
-      "updated_at": "2026-12-03T16:49:09-05:00",
-      "company": "MongoDB",
-      "first_seen": "2026-11-20T18:54:21.909740+00:00"
     },
     {
       "id": "greenhouse:robinhood:8357464",
