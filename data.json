@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:50:00.545345+00:00",
+  "generated_at": "2026-12-15T17:31:02.270623+00:00",
   "errors": [
     "Udemy (udemy): HTTP Error 404: Not Found",
     "Amplitude (amplitude): HTTP Error 404: Not Found",
@@ -118,15 +118,6 @@
       "updated_at": "2026-11-19T17:47:07-05:00",
       "company": "Coinbase",
       "first_seen": "2026-09-09T00:49:44.937240+00:00"
-    },
-    {
-      "id": "greenhouse:coinbase:8175366",
-      "title": "Business Controller Intern",
-      "location": "Hybrid - New York, NY",
-      "url": "https://www.coinbase.com/careers/positions/8175366?gh_jid=8175366",
-      "updated_at": "2026-11-19T17:47:05-05:00",
-      "company": "Coinbase",
-      "first_seen": "2026-09-08T22:50:17.760840+00:00"
     }
   ]
 }
