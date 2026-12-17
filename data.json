@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:53:04.845761+00:00",
+  "generated_at": "2026-12-17T18:44:40.081750+00:00",
   "errors": [
     "Udemy (udemy): HTTP Error 404: Not Found",
     "Amplitude (amplitude): HTTP Error 404: Not Found",
@@ -11,6 +11,15 @@
     "Clari (clari): HTTP Error 404: Not Found"
   ],
   "postings": [
+    {
+      "id": "greenhouse:stripe:8496305",
+      "title": "Finance & Strategy Intern",
+      "location": "San Francisco, New York",
+      "url": "https://stripe.com/jobs/search?gh_jid=8496305",
+      "updated_at": "2026-12-17T13:01:49-05:00",
+      "company": "Stripe",
+      "first_seen": "2026-12-17T18:44:40.081750+00:00"
+    },
     {
       "id": "greenhouse:mongodb:8462946",
       "title": "2027 - Finance Intern, San Francisco",
