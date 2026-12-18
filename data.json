@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:13:12.790394+00:00",
+  "generated_at": "2026-12-18T19:06:17.785517+00:00",
   "errors": [
     "Udemy (udemy): HTTP Error 404: Not Found",
     "Amplitude (amplitude): HTTP Error 404: Not Found",
@@ -7,6 +7,7 @@
     "Iterable (iterable): HTTP Error 404: Not Found",
     "HubSpot (hubspot): HTTP Error 404: Not Found",
     "Netflix (netflix): HTTP Error 404: Not Found",
+    "Gopuff (gopuff): The read operation timed out",
     "Plaid (plaid): HTTP Error 404: Not Found",
     "Clari (clari): HTTP Error 404: Not Found"
   ],
@@ -25,7 +26,7 @@
       "title": "2027 - Finance Intern, San Francisco",
       "location": "San Francisco",
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8462946",
-      "updated_at": "2026-12-08T14:28:38-05:00",
+      "updated_at": "2026-12-18T10:06:28-05:00",
       "company": "MongoDB",
       "first_seen": "2026-12-08T21:04:55.631779+00:00"
     },
@@ -79,7 +80,7 @@
       "title": "Sales Analytics Intern 2027 (USA)",
       "location": "San Francisco, CA, US; Remote, US",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214783",
-      "updated_at": "2026-11-12T14:42:59-05:00",
+      "updated_at": "2026-12-18T11:18:52-05:00",
       "company": "Pinterest",
       "first_seen": "2026-11-12T20:11:43.992514+00:00"
     },
