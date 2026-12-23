@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:30:13.061285+00:00",
+  "generated_at": "2026-12-23T00:01:39.420579+00:00",
   "errors": [
     "Udemy (udemy): HTTP Error 404: Not Found",
     "Amplitude (amplitude): HTTP Error 404: Not Found",
@@ -7,10 +7,29 @@
     "Iterable (iterable): HTTP Error 404: Not Found",
     "HubSpot (hubspot): HTTP Error 404: Not Found",
     "Netflix (netflix): HTTP Error 404: Not Found",
+    "Gopuff (gopuff): The read operation timed out",
     "Plaid (plaid): HTTP Error 404: Not Found",
     "Clari (clari): HTTP Error 404: Not Found"
   ],
   "postings": [
+    {
+      "id": "greenhouse:robinhood:8207970",
+      "title": "Security Risk Management Intern (Summer 2027)",
+      "location": "Menlo Park, CA",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
+      "updated_at": "2026-12-22T17:21:03-05:00",
+      "company": "Robinhood",
+      "first_seen": "2026-12-23T00:01:39.420579+00:00"
+    },
+    {
+      "id": "greenhouse:mongodb:8446166",
+      "title": "2027 - Sales Intern, US",
+      "location": "Austin; New York City",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8446166",
+      "updated_at": "2026-12-22T17:35:36-05:00",
+      "company": "MongoDB",
+      "first_seen": "2026-12-23T00:01:39.420579+00:00"
+    },
     {
       "id": "greenhouse:stripe:8496305",
       "title": "Finance & Strategy Intern",
