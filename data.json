@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:01:20.286507+00:00",
+  "generated_at": "2026-12-24T00:32:52.520167+00:00",
   "errors": [
     "Coursera (coursera): HTTP Error 404: Not Found",
     "Udemy (udemy): HTTP Error 404: Not Found",
@@ -8,7 +8,6 @@
     "Iterable (iterable): HTTP Error 404: Not Found",
     "HubSpot (hubspot): HTTP Error 404: Not Found",
     "Netflix (netflix): HTTP Error 404: Not Found",
-    "Gopuff (gopuff): The read operation timed out",
     "Plaid (plaid): HTTP Error 404: Not Found",
     "Clari (clari): HTTP Error 404: Not Found"
   ],
@@ -129,15 +128,6 @@
       "updated_at": "2026-09-10T13:03:58-04:00",
       "company": "Coinbase",
       "first_seen": "2026-09-10T18:35:24.909233+00:00"
-    },
-    {
-      "id": "greenhouse:coinbase:8175453",
-      "title": "Tax Operations Intern",
-      "location": "Hybrid - New York, NY",
-      "url": "https://www.coinbase.com/careers/positions/8175453?gh_jid=8175453",
-      "updated_at": "2026-11-19T17:47:07-05:00",
-      "company": "Coinbase",
-      "first_seen": "2026-09-09T00:49:44.937240+00:00"
     }
   ]
 }
