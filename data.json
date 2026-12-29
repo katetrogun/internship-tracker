@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:57:05.686427+00:00",
+  "generated_at": "2026-12-29T03:24:57.327848+00:00",
   "errors": [
     "Coursera (coursera): HTTP Error 404: Not Found",
     "Udemy (udemy): HTTP Error 404: Not Found",
@@ -8,7 +8,6 @@
     "Iterable (iterable): HTTP Error 404: Not Found",
     "HubSpot (hubspot): HTTP Error 404: Not Found",
     "Netflix (netflix): HTTP Error 404: Not Found",
-    "Gopuff (gopuff): The read operation timed out",
     "Plaid (plaid): HTTP Error 404: Not Found",
     "Clari (clari): HTTP Error 404: Not Found"
   ],
@@ -120,24 +119,6 @@
       "updated_at": "2026-10-31T00:15:34.399000+00:00",
       "company": "Palantir",
       "first_seen": "2026-10-31T20:31:10.285256+00:00"
-    },
-    {
-      "id": "greenhouse:coinbase:8175569",
-      "title": "Institutional Operations Intern",
-      "location": "Hybrid - New York, NY",
-      "url": "https://www.coinbase.com/careers/positions/8175569?gh_jid=8175569",
-      "updated_at": "2026-11-10T13:18:17-05:00",
-      "company": "Coinbase",
-      "first_seen": "2026-10-22T23:45:17.268520+00:00"
-    },
-    {
-      "id": "greenhouse:coinbase:8187551",
-      "title": "Sales Intern",
-      "location": "Hybrid - New York, NY",
-      "url": "https://www.coinbase.com/careers/positions/8187551?gh_jid=8187551",
-      "updated_at": "2026-09-10T13:03:58-04:00",
-      "company": "Coinbase",
-      "first_seen": "2026-09-10T18:35:24.909233+00:00"
     }
   ]
 }
