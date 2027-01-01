@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:58:08.300217+00:00",
+  "generated_at": "2027-01-01T10:40:35.327287+00:00",
   "errors": [
     "Coursera (coursera): HTTP Error 404: Not Found",
     "Udemy (udemy): HTTP Error 404: Not Found",
@@ -20,15 +20,6 @@
       "updated_at": "2026-12-28T13:40:56-05:00",
       "company": "Dropbox",
       "first_seen": "2026-12-28T20:57:05.686427+00:00"
-    },
-    {
-      "id": "greenhouse:robinhood:8207970",
-      "title": "Security Risk Management Intern (Summer 2027)",
-      "location": "Menlo Park, CA",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
-      "updated_at": "2026-12-22T17:21:03-05:00",
-      "company": "Robinhood",
-      "first_seen": "2026-12-23T00:01:39.420579+00:00"
     },
     {
       "id": "greenhouse:mongodb:8446166",
@@ -56,24 +47,6 @@
       "updated_at": "2026-12-22T09:28:14-05:00",
       "company": "MongoDB",
       "first_seen": "2026-12-08T21:04:55.631779+00:00"
-    },
-    {
-      "id": "greenhouse:robinhood:8412429",
-      "title": "Internal Communications Intern (Summer 2027)",
-      "location": "New York, NY",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429",
-      "updated_at": "2026-12-01T12:30:00-05:00",
-      "company": "Robinhood",
-      "first_seen": "2026-12-02T09:12:18.482953+00:00"
-    },
-    {
-      "id": "greenhouse:robinhood:8417835",
-      "title": "Corporate Treasury Operations Intern (Summer 2027)",
-      "location": "New York, NY; Washington, DC",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835",
-      "updated_at": "2026-12-01T03:00:35-05:00",
-      "company": "Robinhood",
-      "first_seen": "2026-12-01T11:19:45.264811+00:00"
     },
     {
       "id": "greenhouse:robinhood:8421861",
